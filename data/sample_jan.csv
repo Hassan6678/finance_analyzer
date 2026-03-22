@@ -1,0 +1,37 @@
+date,description,category,amount,balance
+2024-01-01,Payroll ACME Ltd Jan Salary,Salary,3371.89,4824.19
+2024-01-01,Spotify,Entertainment,-8.23,4815.96
+2024-01-01,Tesco Superstore,Groceries,-67.67,4748.29
+2024-01-01,Thames Water,Utilities,-74.61,4673.68
+2024-01-02,Aldi,Groceries,-16.0,4657.68
+2024-01-03,City Lettings Rent,Rent,-1154.78,3502.9
+2024-01-03,Deliveroo,Dining,-48.14,3454.76
+2024-01-03,Deliveroo,Dining,-56.63,3398.13
+2024-01-04,Spotify,Entertainment,-21.37,3376.76
+2024-01-04,Waitrose,Groceries,-31.22,3345.54
+2024-01-05,Thames Water,Utilities,-34.28,3311.26
+2024-01-07,City Lettings Rent,Rent,-1439.66,1871.6
+2024-01-07,Steam Purchase,Entertainment,-22.05,1849.55
+2024-01-08,Deliveroo,Dining,-19.41,1830.14
+2024-01-08,NHS Dental,Healthcare,-64.91,1765.23
+2024-01-08,Octopus Energy,Utilities,-77.98,1687.25
+2024-01-08,Parking Charge,Transport,-49.18,1638.07
+2024-01-09,Parking Charge,Transport,-71.28,1566.79
+2024-01-14,Octopus Energy,Utilities,-58.09,1508.7
+2024-01-14,Spotify,Entertainment,-36.7,1472.0
+2024-01-15,Steam Purchase,Entertainment,-37.78,1434.22
+2024-01-17,Trainline,Transport,-17.4,1416.82
+2024-01-18,BP,Transport,-66.09,1350.73
+2024-01-18,Steam Purchase,Entertainment,-19.63,1331.1
+2024-01-18,Waitrose,Groceries,-19.32,1311.78
+2024-01-19,Deliveroo,Dining,-45.07,1266.71
+2024-01-20,Spotify,Entertainment,-22.77,1243.94
+2024-01-21,Health Centre,Healthcare,-21.33,1222.61
+2024-01-21,Tesco Superstore,Groceries,-12.15,1210.46
+2024-01-22,Lidl,Groceries,-20.9,1189.56
+2024-01-23,Boots Pharmacy,Healthcare,-54.74,1134.82
+2024-01-23,Just Eat,Dining,-26.56,1108.26
+2024-01-24,BACS Salary Jan Salary,Salary,3445.05,4553.31
+2024-01-24,Lidl,Groceries,-42.19,4511.12
+2024-01-24,Virgin Media,Utilities,-43.69,4467.43
+2024-01-29,Aldi,Groceries,-64.46,4402.97

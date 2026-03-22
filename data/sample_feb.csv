@@ -1,0 +1,50 @@
+date,description,category,amount,balance
+2024-02-01,NHS Dental,Healthcare,-74.08,1489.36
+2024-02-01,Spotify,Entertainment,-23.65,1465.71
+2024-02-02,Octopus Energy,Utilities,-82.66,1383.05
+2024-02-02,Payroll ACME Ltd Feb Salary,Salary,3331.76,4714.81
+2024-02-03,City Lettings Rent,Rent,-891.43,3823.38
+2024-02-03,Costa Coffee,Dining,-18.66,3804.72
+2024-02-03,Tesco Superstore,Groceries,-13.46,3791.26
+2024-02-03,Uber,Transport,-38.62,3752.64
+2024-02-04,Aldi,Groceries,-78.67,3673.97
+2024-02-04,Tesco Superstore,Groceries,-63.36,3610.61
+2024-02-05,Deliveroo,Dining,-19.32,3591.29
+2024-02-05,Lidl,Groceries,-26.95,3564.34
+2024-02-05,Waitrose,Groceries,-18.75,3545.59
+2024-02-06,EE Mobile,Utilities,-76.54,3469.05
+2024-02-06,Netflix,Entertainment,-15.04,3454.01
+2024-02-07,Pret A Manger,Dining,-44.16,3409.85
+2024-02-08,Lidl,Groceries,-23.24,3386.61
+2024-02-08,Tesco Superstore,Groceries,-64.94,3321.67
+2024-02-10,Lidl,Groceries,-22.72,3298.95
+2024-02-10,Lidl,Groceries,-80.05,3218.9
+2024-02-11,Netflix,Entertainment,-39.66,3179.24
+2024-02-12,NHS Dental,Healthcare,-88.7,3090.54
+2024-02-12,Tesco Superstore,Groceries,-85.94,3004.6
+2024-02-16,Sainsbury's,Groceries,-46.14,2958.46
+2024-02-16,Shell,Transport,-70.98,2887.48
+2024-02-16,Spotify,Entertainment,-41.38,2846.1
+2024-02-17,PureGym,Healthcare,-76.63,2769.47
+2024-02-17,Trainline,Transport,-69.05,2700.42
+2024-02-18,Octopus Energy,Utilities,-36.35,2664.07
+2024-02-18,Thames Water,Utilities,-94.67,2569.4
+2024-02-18,Trainline,Transport,-69.83,2499.57
+2024-02-19,Waitrose,Groceries,-53.77,2445.8
+2024-02-20,NHS Dental,Healthcare,-16.35,2429.45
+2024-02-20,Netflix,Entertainment,-27.64,2401.81
+2024-02-21,Sainsbury's,Groceries,-13.77,2388.04
+2024-02-21,Trainline,Transport,-67.96,2320.08
+2024-02-22,Waitrose,Groceries,-54.58,2265.5
+2024-02-24,Waitrose,Groceries,-59.45,2206.05
+2024-02-25,Costa Coffee,Dining,-54.66,2151.39
+2024-02-25,Octopus Energy,Utilities,-71.04,2080.35
+2024-02-25,Pret A Manger,Dining,-54.37,2025.98
+2024-02-25,Shell,Transport,-49.28,1976.7
+2024-02-26,Waitrose,Groceries,-56.64,1920.06
+2024-02-27,NHS Dental,Healthcare,-15.76,1904.3
+2024-02-27,Nando's,Dining,-13.67,1890.63
+2024-02-27,Vue Cinema,Entertainment,-40.52,1850.11
+2024-02-28,Trainline,Transport,-33.12,1816.99
+2024-02-29,Aldi,Groceries,-71.83,1745.16
+2024-02-29,Virgin Media,Utilities,-111.8,1633.36

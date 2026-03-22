@@ -1,0 +1,61 @@
+date,description,category,amount,balance
+2024-03-01,Payroll ACME Ltd Mar Salary,Salary,2814.87,4254.65
+2024-03-01,Spotify,Entertainment,-15.76,4238.89
+2024-03-01,Tesco Superstore,Groceries,-32.39,4206.5
+2024-03-02,Amazon Prime,Entertainment,-23.03,4183.47
+2024-03-02,Payroll ACME Ltd Mar Salary,Salary,3720.09,7903.56
+2024-03-02,Virgin Media,Utilities,-76.45,7827.11
+2024-03-03,City Lettings Rent,Rent,-982.35,6844.76
+2024-03-03,Spotify,Entertainment,-44.11,6800.65
+2024-03-03,Vue Cinema,Entertainment,-8.91,6791.74
+2024-03-04,Lidl,Groceries,-62.85,6728.89
+2024-03-04,Urban Homes Ltd Rent,Rent,-1038.2,5690.69
+2024-03-04,Vue Cinema,Entertainment,-37.99,5652.7
+2024-03-05,Aldi,Groceries,-79.68,5573.02
+2024-03-05,Spotify,Entertainment,-39.76,5533.26
+2024-03-05,TfL,Transport,-57.84,5475.42
+2024-03-06,Lidl,Groceries,-59.65,5415.77
+2024-03-07,Parking Charge,Transport,-38.05,5377.72
+2024-03-07,Shell,Transport,-62.61,5315.11
+2024-03-09,Aldi,Groceries,-42.18,5272.93
+2024-03-09,Boots Pharmacy,Healthcare,-55.35,5217.58
+2024-03-09,Pret A Manger,Dining,-57.16,5160.42
+2024-03-09,Sainsbury's,Groceries,-83.71,5076.71
+2024-03-09,Shell,Transport,-42.7,5034.01
+2024-03-09,Uber,Transport,-70.91,4963.1
+2024-03-10,Waitrose,Groceries,-42.29,4920.81
+2024-03-11,NHS Dental,Healthcare,-55.54,4865.27
+2024-03-11,Parking Charge,Transport,-7.64,4857.63
+2024-03-12,Netflix,Entertainment,-31.05,4826.58
+2024-03-14,Octopus Energy,Utilities,-69.14,4757.44
+2024-03-14,Octopus Energy,Utilities,-72.69,4684.75
+2024-03-15,Deliveroo,Dining,-16.7,4668.05
+2024-03-16,Virgin Media,Utilities,-151.68,4516.37
+2024-03-17,Pret A Manger,Dining,-27.65,4488.72
+2024-03-18,BP,Transport,-17.59,4471.13
+2024-03-18,Deliveroo,Dining,-23.37,4447.76
+2024-03-18,Spotify,Entertainment,-43.5,4404.26
+2024-03-18,Trainline,Transport,-17.34,4386.92
+2024-03-18,Virgin Media,Utilities,-66.88,4320.04
+2024-03-19,TfL,Transport,-59.43,4260.61
+2024-03-20,Thames Water,Utilities,-58.78,4201.83
+2024-03-21,Deliveroo,Dining,-46.17,4155.66
+2024-03-21,Lidl,Groceries,-12.08,4143.58
+2024-03-21,TfL,Transport,-46.38,4097.2
+2024-03-22,EE Mobile,Utilities,-80.61,4016.59
+2024-03-23,Netflix,Entertainment,-39.83,3976.76
+2024-03-23,Tesco Superstore,Groceries,-59.34,3917.42
+2024-03-23,Urban Homes Ltd Rent,Rent,-903.19,3014.23
+2024-03-24,Costa Coffee,Dining,-9.47,3004.76
+2024-03-24,Spotify,Entertainment,-12.48,2992.28
+2024-03-25,Amazon Prime,Entertainment,-32.69,2959.59
+2024-03-27,Deliveroo,Dining,-55.45,2904.14
+2024-03-27,Just Eat,Dining,-43.65,2860.49
+2024-03-28,BP,Transport,-65.55,2794.94
+2024-03-28,Steam Purchase,Entertainment,-35.51,2759.43
+2024-03-29,Aldi,Groceries,-42.59,2716.84
+2024-03-29,Nando's,Dining,-45.32,2671.52
+2024-03-29,Urban Homes Ltd Rent,Rent,-1114.91,1556.61
+2024-03-29,Waitrose,Groceries,-34.53,1522.08
+2024-03-30,Lidl,Groceries,-20.19,1501.89
+2024-03-31,British Gas,Utilities,-124.78,1377.11

@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+data/uploads/
+data/reports/
+data/last_transactions.json
+data/.jupyter_runtime/
+
+ollama-data/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
